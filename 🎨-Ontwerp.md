@@ -5,4 +5,8 @@ We zijn begonnen met het schetsen van de pagina's. Hiervoor hebben we spotify ge
 
 Na het schetsen zijn we verder gegaan in Figma zodat we een digitaal design hadden waar alles wat duidelijker werd.
 
+<img width=600 src="https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/blob/main/assets/figma_01.jpg" />  
+<img width=600 src="https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/blob/main/assets/figma_02.jpg" />  
+<img width=600 src="https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/blob/main/assets/figma_03.jpg" />  
+
 
