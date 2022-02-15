@@ -6,6 +6,7 @@
 - [🔨 Bouwen](https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%94%A8-Bouwen)
 - [📐 Integreren](https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%93%90-Integreren)
 - [✨ Testen](https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/wiki/%E2%9C%A8-Testen)
+- [💻 Code conventies](https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%92%BB-Code-conventies)
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page)
