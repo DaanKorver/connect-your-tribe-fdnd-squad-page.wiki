@@ -1,5 +1,5 @@
-Tijdens het bouwen kwamen we tegen het probleem aan dat we iets te weinig content hadden om de gehele pagina te vullen. Hierdoor moesten we wat extras bedenken waardoor er meer opvulling op de pagina was. Hiervoor hebben wij bedacht om een sidebar te maken om nog wat extra content aan de pagina te geven.
+Wij begonnen deze opdracht met het bouwen van de pagina waarop alle studenten worden getoond in tabel vorm, tegelijkertijd was Boudewijn bezig met het maken van de detailpage waar de specifieke API data van de desbetreffende student word getoond. Toen beide pagina's klaar waren hebben wij deze tot één geheel samen gevoegd en gekeken waar wij nu stonden in het algehele project.
 
-In deze sidebar hebben wij 5 random studenten staan waar je op kan klikken op door te linken naar hun detail pagina.
+Wij kwamen er toen achter dat de door de API geleverde data voor ons niet genoeg zou gaan zijn om de volledige detailpagina te vullen. Wij hebben hierdoor iets extra's bedacht, namelijk: een sidebar waarin vijf willekeurige studenten worden getoond. Het is mogelijk om op deze vijf studenten te klikken, je word dan doorverwezen naar hun detailpagina.
 
 <img src="https://github.com/DaanKorver/connect-your-tribe-fdnd-squad-page/blob/main/assets/sidebar.png" />
