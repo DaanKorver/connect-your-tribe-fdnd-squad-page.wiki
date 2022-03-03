@@ -1,0 +1,1 @@
+Het testen door de door mij geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website.
