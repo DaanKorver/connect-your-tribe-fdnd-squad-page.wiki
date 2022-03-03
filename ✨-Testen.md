@@ -1,1 +1,1 @@
-Het testen door de door mij geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website.
+Het testen door de door ons geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Daarnaast deden wij om de zoveel tijd met elkaar een code-review, bijvoorbeeld als er een bepaalde functionaliteit klaar voor review was. Als dat zo was dan keken wij naar elkaars code en gaven wij hier feedback op met bijvoorbeeld verbeteringen, denk hierbij aan bijvoorbeeld: comments, enters, tabs enzovoort.
